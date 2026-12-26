@@ -77,7 +77,7 @@ keep controls and derivatives outside originals:
   originals/Box 2/           # preserved source files
   batch-inputs/baseline-001.txt
   jobs/baseline-001/         # scan outputs and mechanical receipt
-  organized/                # optional descriptive filing
+  organized/                # linked folders or separately filed documents
 ```
 
 The collection's existing status or plan records the frozen scope, retry budget
@@ -111,6 +111,39 @@ add `--fetch`; obtain only the required controls/text for reading. See
 resume commands. Search accepted filed material with repeated `--document` and
 unfiled text with repeated `--job`; a filed preferred reading takes precedence
 for the same original. No `file` operation is necessary to read a scan job.
+
+## Linked descriptive folders
+
+Give each document, packet or series one primary folder and link it from the collection contents. Reuse existing placements and readings. Use a supported name or a provisional label that explains what is uncertain. Link related folders instead of duplicating originals.
+
+In this synthetic example, the starter job contains a photograph and a report with a usable text layer. The folder for the report alone could contain the following `organized/Orchard trials/README.md`.
+
+```markdown
+# Orchard trials
+
+The cover names the trial. The planting plan compares several varieties.
+The author and date are unknown.
+
+[Report text](../../jobs/baseline-001/pages/by-source/Box%202/report.pdf/extract.txt) · [Original](../../originals/Box%202/report.pdf)
+
+Use physical PDF pages in file order. Check the original for plot labels in the drawing on page 2.
+```
+
+For a packet, list each member in order with its preferred text or gap, original and locator. Explain the grouping and distinguish capture order from a supported reading sequence. Link any existing source map or receipt. Resolve each relative link from the file that contains it.
+
+Search the exact linked text with ordinary text tools. In the example, `reading --job` also selects the photograph. Report the actual search scope. A README alone has no filing receipt. Reserve `reading --document` and `check` for genuine filed documents. Keep the [copying workflow](filing-and-reading.md) optional.
+
+## First attempts and deferred review
+
+Work through eligible missing readings once before spending the retry budget. Keep one deferred list in the existing collection records. For each unresolved source, retain its original link, position, attempt state, evidence, limit and next decision. Distinguish a block before extraction from a failed attempt and from usable text with known gaps. Continue independent work while a source is blocked. Stop affected writes immediately on an integrity or ownership conflict.
+
+After the first pass, compare the selected set with completed work and the deferred list. Group similar problems for review. The reviewer recommends a disposition. The lead records qualified text with precise limits, a justified exception with no accepted text, or a specific action that remains open. A retry needs a reason and remaining allowance. A deferred entry alone earns no coverage.
+
+### Large files
+
+Check the size, expected units when known, available space and tool limits before starting. Budget for retrieval, staging, temporary products, retained results and review together. Isolate a large input so it cannot exhaust another job's allowance. Use a separately authorized bounded inspection if full extraction cannot fit.
+
+For example, a volume may exceed the agreed page limit. Record how the extent was established, which guard stopped the work and whether any page was opened. A metadata check yields no reading. If only selected pages were read, link those pages and state what remains unseen. Preserve the whole original and the stop record. An unknown extent stays unknown. Follow the [format limits](processing.md#outputs-and-coverage) before choosing another route.
 
 ## Evidence and reading
 
@@ -159,6 +192,8 @@ Mechanical integrity does not certify recognition or historical identity.
 
 ## Closeout and resume
 
+Before release, have someone independent of production reconcile the ordered selection against the actual results. Compare exact paths and counts, check for missing and duplicate assignments, and verify changed hashes, units and links under the [review protocol](agents.md#independent-review). Follow a representative route from contents through preferred text to the original locator. Record any untested access, discrepancies and corrections, then recheck affected results.
+
 A baseline can finish **with enumerated exceptions** when:
 
 1. The frozen selected set is reconciled and every source has an explicit outcome.
@@ -183,11 +218,10 @@ separate results. Optional curation, perfect transcription, handwriting, tables
 and Docling enrichment do not reopen a completed declared baseline. New sources
 or chosen improvements become another bounded task.
 
-On interruption preserve successful outputs, receipts, staging and history;
-record actual pending work and the exact restart point. Repeat the original
-command within the declared retry budget. Independent source failures may
-continue under best-effort extraction. Changed originals/settings, modified or
-untracked outputs, unsafe paths, conflicting writers and storage/publication
-failures require inspection. Never delete evidence to force progress. For
-optional filing/conversion, an integrity or publication failure leaves that
-operation incomplete even when earlier text remains usable.
+### Recover an interruption
+
+1. Stop taking new work. Record the last verified step, active writers, exact pending inputs, settings, output location, receipts, deferred items and remaining attempts. Preserve completed and staged bytes.
+2. Check the live writer and locks before taking ownership. Compare originals, settings and existing outputs with the checkpoint. If anything changed, staging is incomplete or a publication failed, keep that work on hold for inspection. Never delete evidence to force a restart.
+3. For a safe scan resume, repeat the same command within the remaining allowance. Follow [scan recovery](processing.md#recovery-and-exit-status) for prepared outputs and exit codes. Reconcile what actually completed before advancing. Filing and conversion retain their own recovery rules.
+
+At handoff, confirm that writers have stopped, release their reservations and record the final review, outstanding holds and next action together. If a writer is still active, keep its ownership explicit and leave the handoff open.

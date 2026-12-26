@@ -25,6 +25,8 @@ finish with enumerated exceptions. It includes a generic starter layout and
 commands. No filing, duplicate original copies, database or Docling model setup
 is required for that baseline.
 
+For a browsable collection, [link descriptive folders](docs/workflow.md#linked-descriptive-folders) to the originals and preferred readings. Start with [first attempts](docs/workflow.md#first-attempts-and-deferred-review), then review the exceptions together.
+
 Read/search explicitly selected existing documents and extraction jobs:
 
 ```sh

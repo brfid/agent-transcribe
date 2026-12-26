@@ -94,6 +94,10 @@ consequential wording; sampled inspection supports only the sampled spans. A too
 report or repeated agent agreement does not establish recognition accuracy or
 independent historical corroboration. Keep review evidence with the document.
 
+For routine work, the lead can review a separate producer's results. Reuse prior checks when their inputs, settings and hashes still match. Automate membership and link checks across the entire changed set. Sample a representative changed reading against its original and inspect flagged gaps. Record the spans checked and widen the sample when a defect may recur.
+
+For a new method, disputed grouping, replacement of accepted text or recovery from an integrity failure, use a reviewer separate from both producer and approver. Test a new method on a bounded example first. Keep unresolved cases in the [deferred review](workflow.md#first-attempts-and-deferred-review) with their actual attempt state.
+
 The lead applies the [completion standard](workflow.md#closeout-and-resume),
 including separate extraction, identification, and filing claims. It owns shared
 record updates and corrections; reviewers remain read-only.
